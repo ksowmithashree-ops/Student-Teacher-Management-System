@@ -1,0 +1,108 @@
+body {
+    margin: 0px;
+}
+
+#container {
+    background-color: #EAF3FB;
+    width: 100%;
+    height: 100%;
+}
+
+#header {
+    background-color: #0878C9;
+    width: 100%;
+    height: 7%;
+    color: #FFFFFF;
+}
+
+#menus {
+    background-color: #B9DDF8;
+    width: 100%;
+    height: 15%;
+    color: #123B63;
+}
+
+#content {
+    background-color: #DCEEFF;
+    width: 100%;
+    height: 70%;
+    color: #123B63;
+}
+
+#footer {
+    background-color: #83C4F2;
+    width: 100%;
+    height: 8%;
+    color: #FFFFFF;
+}
+
+#contenttable {
+    background-color: #FFFFFF;
+    margin-left: 25%;
+    width: 50%;
+    height: 50%;
+    text-align: center;
+    color: #123B63;
+}
+
+#registertable {
+    background-color: #FFFFFF;
+    color: #123B63;
+    margin-left: 25%;
+    width: 50%;
+    height: 75%;
+    text-align: center;
+}
+
+#contenttable {
+    text-decoration: none;
+    color: #123B63;
+}
+
+input[type=text],
+input[type=password],
+input[type="email"],
+input[type=number] {
+    width: 50%;
+    height: 100%;
+    background-color: #FFFFFF;
+    color: #123B63;
+    border: 2px solid #65B8F3;
+    border-radius: 5px;
+}
+
+input[type=submit] {
+    width: 25%;
+    height: 100%;
+    background-color: #06366F;
+    color: #FFFFFF;
+    border: 2px solid #06366F;
+    border-radius: 5px;
+}
+
+input, select {
+    color: #123B63;
+    background-color: #FFFFFF;
+    width: 50%;
+    height:100%;
+    border:2px solid black;
+    border-radius: 5px;
+
+}
+
+select {
+    border: 2px solid #65B8F3;
+    border-radius: 5px;width: 50%;
+    height:100%;
+    border:2px solid black;
+    border-radius: 5px;
+
+}
+
+input::placeholder {
+    color: #71849A;
+}
+
+input[type=submit]:hover {
+    background-color: #0B4A91;
+}
